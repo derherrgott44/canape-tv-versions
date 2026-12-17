@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "sf",
+      "titre": "Science-fiction"
+    }
+  ],
+  "avatars": [
+    {
+      "id": 1,
+      "theme": "sf",
+      "image": "sf_001.webp",
+      "miniature": "sf_001_m.webp"
+    },
+    {
+      "id": 2,
+      "theme": "sf",
+      "image": "sf_002.webp",
+      "miniature": "sf_002_m.webp"
+    },
+    {
+      "id": 3,
+      "theme": "sf",
+      "image": "sf_003.webp",
+      "miniature": "sf_003_m.webp"
+    },
+    {
+      "id": 4,
+      "theme": "sf",
+      "image": "sf_004.webp",
+      "miniature": "sf_004_m.webp"
+    },
+    {
+      "id": 5,
+      "theme": "sf",
+      "image": "sf_005.webp",
+      "miniature": "sf_005_m.webp"
+    },
+    {
+      "id": 6,
+      "theme": "sf",
+      "image": "sf_006.webp",
+      "miniature": "sf_006_m.webp"
+    },
+    {
+      "id": 7,
+      "theme": "sf",
+      "image": "sf_007.webp",
+      "miniature": "sf_007_m.webp"
+    }
+  ]
+}
